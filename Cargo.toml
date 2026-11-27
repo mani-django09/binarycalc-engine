@@ -4,6 +4,13 @@ description = "Number base, binary text, Morse, LCM, GCF and factor tools in Rus
 license = "MIT"
 version = "0.1.0"
 edition = "2021"
+homepage = "https://www.binarycalc.com/"
+repository = "https://github.com/mani-django09/binarycalc-engine"
+documentation = "https://docs.rs/binarycalc-engine"
+readme = "README.md"
+keywords = ["binary", "morse-code", "base-conversion", "hexadecimal", "webassembly"]
+categories = ["encoding", "mathematics", "wasm"]
+exclude = ["examples/", "js/"]
 
 [lib]
 crate-type = ["cdylib", "rlib"]
